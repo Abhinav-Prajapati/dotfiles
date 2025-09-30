@@ -1,0 +1,56 @@
+{
+  // --- Editor & Workbench Settings ---
+  "editor.fontFamily": "DaddyTimeMono Nerd Font",
+  "editor.fontLigatures": true,
+  "workbench.iconTheme": "material-icon-theme",
+  "workbench.colorTheme": "GitHub Dark",
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  // --- Formatting ---
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  // --- Bracket-pair guides ---
+  "editor.guides.bracketPairs": true,
+  "editor.guides.bracketPairsHorizontal": true,
+  "editor.guides.highlightActiveBracketPair": true,
+  // --- Vim Settings ---
+  "vim.leader": " ",
+  "vim.useSystemClipboard": true,
+  // Highlight on yank
+  "vim.highlightedyank.enable": true,
+  "vim.highlightedyank.duration": 200,
+  // Map 'jk' to Escape in Insert Mode
+  "vim.insertModeKeyBindings": [
+    {
+      "before": [
+        "j",
+        "k"
+      ],
+      "after": [
+        "<Esc>"
+      ]
+    }
+  ],
+  // Custom keybindings for Normal Mode
+  "vim.normalModeKeyBindings": [
+    {
+      "before": [
+        "<leader>",
+        "f",
+        "f"
+      ],
+      "commands": [
+        "workbench.action.quickOpen"
+      ]
+    },
+    {
+      "before": [
+        "<leader>",
+        "e"
+      ],
+      "commands": [
+        "workbench.action.toggleSidebarVisibility"
+      ]
+    }
+  ]
+}
