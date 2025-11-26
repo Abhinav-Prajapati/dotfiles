@@ -149,3 +149,7 @@ if [[ -z "$TMUX" && "$TERM_PROGRAM" != "vscode" ]]; then
         fi
     fi
 fi
+
+export PATH=/home/titan/.local/bin:/opt/cuda/bin:/home/titan/.bun/bin:/opt/cuda/bin:/home/titan/.bun/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/var/lib/snapd/snap/bin
+source /usr/share/nvm/init-nvm.sh
+export UV_CACHE_DIR=/mnt/vault/cache/uv
